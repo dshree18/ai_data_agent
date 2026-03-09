@@ -1,0 +1,9 @@
+{
+  "dependencies": [
+    "."
+  ],
+  "graphs": {
+    "ai_data_agent": "./langgraph_agent.py:build_graph"
+  },
+  "env": ".env"
+}

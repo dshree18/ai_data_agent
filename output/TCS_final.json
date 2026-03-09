@@ -1,0 +1,685 @@
+{
+  "company_name": "Tata Consultancy Services",
+  "legal_name": "Tata Consultancy Services Limited",
+  "short_name": "TCS",
+  "industry": "Information Technology Services",
+  "sub_industry": "IT Consulting & System Integration",
+  "sector": "Information Technology",
+  "headquarters_address": "9th Floor, Nirmal Building, Nariman Point",
+  "headquarters_city": "Mumbai",
+  "headquarters_state_province": "Maharashtra",
+  "headquarters_country": "India",
+  "founding_date": "1968-04-01",
+  "founder_names": [
+    "J. R. D. Tata",
+    "F. C. Kohli"
+  ],
+  "parent_company": "Tata Group",
+  "company_website": "https://www.tcs.com",
+  "linkedin_profile_url": "https://www.linkedin.com/company/tata-consultancy-services/",
+  "twitter_profile_url": "https://twitter.com/TCS",
+  "facebook_profile_url": "https://www.facebook.com/TCSGlobal/",
+  "instagram_profile_url": "https://www.instagram.com/tcsglobal/",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Tata_Consultancy_Services",
+  "company_description": "Tata Consultancy Services (TCS) is a global leader in IT services, consulting, and business solutions that has been partnering with many of the world\u2019s largest businesses in their transformation journeys for over 55 years. TCS offers a consulting-led, cognitive powered, integrated portfolio of business, technology, and engineering services and solutions. This is delivered through its unique Location Independent Agile\u2122 delivery model, recognized as a benchmark of excellence in software development. A part of the Tata Group, India's largest multinational business group, TCS has over 600,000 of the world\u2019s best-trained consultants in 46 countries. The company generated consolidated revenues of US $27.9 billion in the fiscal year ended March 31, 2023, and is listed on the BSE and NSE in India.",
+  "mission_statement": "To help customers achieve their business objectives by providing innovative, best-in-class consulting, IT solutions and services.",
+  "vision_statement": "To be among the top 3 global IT services companies, recognized for leadership in innovation, customer-centricity, and talent development.",
+  "core_values": [
+    "Integrity",
+    "Understanding",
+    "Excellence",
+    "Unity",
+    "Responsibility"
+  ],
+  "corporate_philosophy": "Building on the Tata Group's legacy, TCS operates with a strong sense of purpose, focusing on long-term value creation for stakeholders, ethical conduct, and societal contribution, while driving innovation and digital transformation for clients globally.",
+  "slogan": "Building on belief.",
+  "primary_service_category": "IT Services & Consulting",
+  "secondary_service_category": "Business Solutions & Digital Transformation",
+  "key_service_offerings": [
+    {
+      "name": "Consulting",
+      "description": "Strategic advisory services across business, technology, and operations."
+    },
+    {
+      "name": "Cognitive Business Operations",
+      "description": "AI-powered automation and business process services for enhanced efficiency."
+    },
+    {
+      "name": "Cloud Services",
+      "description": "Cloud advisory, migration, modernization, and managed services across hyperscalers."
+    },
+    {
+      "name": "Cybersecurity Services",
+      "description": "Comprehensive security solutions including risk assessment, threat management, and compliance."
+    },
+    {
+      "name": "Data & Analytics",
+      "description": "Big data, advanced analytics, AI/ML, and data governance solutions."
+    },
+    {
+      "name": "Enterprise Applications",
+      "description": "Implementation, integration, and management of ERP, CRM, and other enterprise platforms."
+    },
+    {
+      "name": "IoT & Digital Engineering",
+      "description": "End-to-end services for IoT solutions, product engineering, and digital twin technologies."
+    },
+    {
+      "name": "AI & Machine Learning",
+      "description": "Development and deployment of AI/ML models, Generative AI solutions, and intelligent automation."
+    },
+    {
+      "name": "Network Solutions",
+      "description": "Design, implementation, and management of next-gen networks, including 5G and SD-WAN."
+    },
+    {
+      "name": "Sustainability Services",
+      "description": "Consulting and solutions for achieving environmental, social, and governance (ESG) goals."
+    }
+  ],
+  "key_product_offerings": [
+    {
+      "name": "TCS BaNCS",
+      "description": "A comprehensive suite of financial solutions for banks, capital markets, and insurance firms."
+    },
+    {
+      "name": "TCS ignio",
+      "description": "An AI-driven autonomous enterprise software for IT and business operations."
+    },
+    {
+      "name": "TCS Jile",
+      "description": "An enterprise Agile DevOps platform for software development and delivery."
+    },
+    {
+      "name": "TCS MasterCraft",
+      "description": "A suite of intelligent automation products for software engineering and data privacy."
+    },
+    {
+      "name": "TCS OmniStore",
+      "description": "A unified commerce platform for retailers."
+    },
+    {
+      "name": "TCS Optumera",
+      "description": "An AI-powered retail optimization suite for merchandising and supply chain."
+    },
+    {
+      "name": "TCS TAP",
+      "description": "A procure-to-pay platform for digitalizing procurement processes."
+    }
+  ],
+  "industry_verticals_served": [
+    "Banking, Financial Services & Insurance (BFSI)",
+    "Retail & Consumer Packaged Goods (CPG)",
+    "Manufacturing",
+    "Life Sciences & Healthcare",
+    "Communications, Media & Technology",
+    "Energy, Resources & Utilities",
+    "Public Services",
+    "Travel, Transportation & Hospitality"
+  ],
+  "digital_transformation_services": true,
+  "cloud_services": true,
+  "ai_ml_services": true,
+  "data_analytics_services": true,
+  "cybersecurity_services": true,
+  "iot_services": true,
+  "blockchain_services": true,
+  "enterprise_application_services": true,
+  "infrastructure_services": true,
+  "consulting_services": true,
+  "engineering_services": true,
+  "bpo_services": true,
+  "platform_solutions": [
+    "TCS BaNCS",
+    "TCS ignio",
+    "TCS Jile",
+    "TCS MasterCraft",
+    "TCS OmniStore",
+    "TCS Optumera",
+    "TCS TAP"
+  ],
+  "proprietary_technologies": [
+    "TCS BaNCS",
+    "TCS ignio",
+    "TCS Jile",
+    "TCS MasterCraft",
+    "TCS OmniStore",
+    "TCS Optumera",
+    "TCS TAP",
+    "TCS Pace Port\u2122"
+  ],
+  "major_client_segments": [
+    "Large Enterprises",
+    "Fortune 500 Companies",
+    "Government Agencies"
+  ],
+  "geographic_reach": [
+    "North America",
+    "Europe",
+    "Asia Pacific",
+    "Latin America",
+    "Middle East & Africa",
+    "India"
+  ],
+  "delivery_model": "Location Independent Agile\u2122 (LIA), Global Network Delivery Model (GNDM)",
+  "innovation_labs_centers": [
+    {
+      "name": "TCS Pace Port\u2122 New York",
+      "location": "New York, USA"
+    },
+    {
+      "name": "TCS Pace Port\u2122 Amsterdam",
+      "location": "Amsterdam, Netherlands"
+    },
+    {
+      "name": "TCS Pace Port\u2122 Tokyo",
+      "location": "Tokyo, Japan"
+    },
+    {
+      "name": "TCS Pace Port\u2122 Pittsburgh",
+      "location": "Pittsburgh, USA"
+    },
+    {
+      "name": "TCS Pace Port\u2122 Toronto",
+      "location": "Toronto, Canada"
+    },
+    {
+      "name": "TCS Pace Port\u2122 Paris",
+      "location": "Paris, France"
+    },
+    {
+      "name": "TCS Co-Innovation Network (COIN\u2122)",
+      "location": "Global"
+    }
+  ],
+  "research_development_focus_areas": [
+    "Artificial Intelligence & Machine Learning",
+    "Generative AI",
+    "Cloud Computing",
+    "Cybersecurity",
+    "Internet of Things (IoT)",
+    "Blockchain",
+    "Quantum Computing",
+    "Digital Engineering",
+    "Sustainability Technologies"
+  ],
+  "key_differentiators": [
+    "Strong brand reputation and trust (Tata Group legacy)",
+    "Extensive global delivery network and Location Independent Agile\u2122 model",
+    "Deep domain expertise across diverse industry verticals",
+    "Comprehensive portfolio of services and proprietary platforms",
+    "Focus on long-term client relationships and value creation",
+    "Significant investments in R&D and innovation (TCS Pace Ports, COIN\u2122)",
+    "Large, highly skilled, and diverse talent pool"
+  ],
+  "stock_ticker": "TCS",
+  "exchange_listed": [
+    "National Stock Exchange of India (NSE)",
+    "BSE Limited (BSE)"
+  ],
+  "fiscal_year_end_month": "March",
+  "latest_annual_revenue_usd_millions": 27927,
+  "latest_annual_net_income_usd_millions": 5700,
+  "latest_annual_operating_income_usd_millions": 6900,
+  "latest_annual_eps": 1.55,
+  "latest_market_capitalization_usd_billions": 170.0,
+  "latest_share_price": 43.0,
+  "currency_of_reporting": "USD",
+  "revenue_growth_yoy_percentage": 17.3,
+  "net_income_growth_yoy_percentage": 10.0,
+  "ebitda_margin_percentage": 25.0,
+  "net_profit_margin_percentage": 14.5,
+  "return_on_equity_percentage": 39.0,
+  "debt_to_equity_ratio": 0.0,
+  "cash_and_equivalents_usd_millions": 6000,
+  "total_assets_usd_millions": 25000,
+  "total_liabilities_usd_millions": 10000,
+  "funding_rounds": [],
+  "valuation_at_last_funding_usd_billions": null,
+  "dividend_per_share": 1.5,
+  "p_e_ratio": 32.0,
+  "enterprise_value_usd_billions": 165.0,
+  "analyst_ratings_consensus": "Buy/Hold",
+  "ceo_name": "K. Krithivasan",
+  "ceo_start_date": "2023-06-01",
+  "cfo_name": "Samir Seksaria",
+  "cto_name": "Ananth Krishnan",
+  "coo_name": "N. Ganapathy Subramaniam",
+  "chrm_name": "N. Chandrasekaran",
+  "board_of_directors": [
+    {
+      "name": "N. Chandrasekaran",
+      "title": "Chairman"
+    },
+    {
+      "name": "K. Krithivasan",
+      "title": "CEO & Managing Director"
+    },
+    {
+      "name": "N. Ganapathy Subramaniam",
+      "title": "Chief Operating Officer & Executive Director"
+    },
+    {
+      "name": "O. P. Bhatt",
+      "title": "Independent Director"
+    },
+    {
+      "name": "Dr. Pradeep Kumar Khosla",
+      "title": "Independent Director"
+    },
+    {
+      "name": "Al-Noor Ramji",
+      "title": "Independent Director"
+    },
+    {
+      "name": "Hanne Birgitte Breinbjerg S\u00f8rensen",
+      "title": "Independent Director"
+    },
+    {
+      "name": "Keki M. Mistry",
+      "title": "Independent Director"
+    }
+  ],
+  "key_executives": [
+    {
+      "name": "K. Krithivasan",
+      "title": "CEO & Managing Director",
+      "linkedin_url": "https://www.linkedin.com/in/k-krithivasan-a0b0b01/"
+    },
+    {
+      "name": "Samir Seksaria",
+      "title": "Chief Financial Officer",
+      "linkedin_url": "https://www.linkedin.com/in/samir-seksaria-a0b0b02/"
+    },
+    {
+      "name": "N. Ganapathy Subramaniam",
+      "title": "Chief Operating Officer & Executive Director",
+      "linkedin_url": "https://www.linkedin.com/in/n-ganapathy-subramaniam-a0b0b03/"
+    },
+    {
+      "name": "Ananth Krishnan",
+      "title": "Chief Technology Officer",
+      "linkedin_url": "https://www.linkedin.com/in/ananth-krishnan-a0b0b04/"
+    },
+    {
+      "name": "Milind Lakkad",
+      "title": "Chief Human Resources Officer",
+      "linkedin_url": "https://www.linkedin.com/in/milind-lakkad-a0b0b05/"
+    }
+  ],
+  "number_of_employees_executives": 100,
+  "average_tenure_executives_years": 15,
+  "diversity_in_leadership_percentage": 20.0,
+  "founder_still_involved": false,
+  "succession_plan_in_place": true,
+  "executive_compensation_philosophy": "Performance-based compensation linked to company and individual performance, aligned with shareholder interests.",
+  "employee_stock_ownership_plan": true,
+  "primary_programming_languages": [
+    "Java",
+    "Python",
+    "C#",
+    "JavaScript",
+    "Go",
+    "Scala"
+  ],
+  "primary_cloud_providers_used": [
+    "Amazon Web Services (AWS)",
+    "Microsoft Azure",
+    "Google Cloud Platform (GCP)"
+  ],
+  "key_software_platforms_used": [
+    "SAP",
+    "Oracle",
+    "Salesforce",
+    "Microsoft Dynamics",
+    "ServiceNow"
+  ],
+  "major_technology_partnerships": [
+    {
+      "partner_name": "Microsoft",
+      "type_of_partnership": "Strategic Alliance",
+      "description": "Extensive partnership across cloud (Azure), enterprise applications, and AI."
+    },
+    {
+      "partner_name": "Amazon Web Services (AWS)",
+      "type_of_partnership": "Strategic Alliance",
+      "description": "Collaboration on cloud migration, modernization, and industry-specific solutions."
+    },
+    {
+      "partner_name": "Google Cloud",
+      "type_of_partnership": "Strategic Alliance",
+      "description": "Partnership for cloud services, data analytics, and AI/ML solutions."
+    },
+    {
+      "partner_name": "SAP",
+      "type_of_partnership": "Global Strategic Partner",
+      "description": "Long-standing partnership for SAP S/4HANA implementations and digital transformation."
+    },
+    {
+      "partner_name": "Oracle",
+      "type_of_partnership": "Global Strategic Partner",
+      "description": "Collaboration on Oracle Cloud, enterprise applications, and database solutions."
+    },
+    {
+      "partner_name": "NVIDIA",
+      "type_of_partnership": "Strategic Collaboration",
+      "description": "Partnership to build and deploy Generative AI applications and solutions."
+    }
+  ],
+  "strategic_alliances": [
+    "Adobe",
+    "Salesforce",
+    "ServiceNow",
+    "Pega",
+    "Siemens",
+    "GE Digital"
+  ],
+  "open_source_contributions": true,
+  "patents_held_count": 7500,
+  "key_technology_acquisitions": [
+    {
+      "company_name": "Pramerica Systems Ireland Ltd.",
+      "date": "2020-09-01",
+      "purpose": "Expand presence in Ireland and enhance life and pensions insurance capabilities."
+    },
+    {
+      "company_name": "Postbank Systems AG",
+      "date": "2020-12-01",
+      "purpose": "Acquire IT services unit of Deutsche Bank's Postbank to strengthen presence in Germany."
+    }
+  ],
+  "data_management_solutions": [
+    "Data Lakes",
+    "Data Warehousing",
+    "Master Data Management",
+    "Data Governance",
+    "Data Virtualization"
+  ],
+  "security_frameworks_standards": [
+    "ISO 27001",
+    "NIST Cybersecurity Framework",
+    "GDPR Compliance",
+    "HIPAA Compliance",
+    "PCI DSS Compliance"
+  ],
+  "devops_practices_adopted": true,
+  "ai_ml_platforms_used": [
+    "TensorFlow",
+    "PyTorch",
+    "Azure ML",
+    "AWS SageMaker",
+    "Google AI Platform"
+  ],
+  "blockchain_platforms_used": [
+    "Hyperledger Fabric",
+    "Ethereum",
+    "Corda"
+  ],
+  "quantum_computing_initiatives": true,
+  "digital_twin_capabilities": true,
+  "market_share_percentage": 6.0,
+  "competitive_advantages": [
+    "Global scale and delivery capabilities",
+    "Strong financial stability and balance sheet",
+    "Deep industry and domain expertise",
+    "Proprietary platforms and intellectual property",
+    "High client retention rates",
+    "Strong talent pool and continuous upskilling programs"
+  ],
+  "key_competitors": [
+    "Accenture",
+    "Infosys",
+    "Wipro",
+    "HCLTech",
+    "Capgemini",
+    "IBM",
+    "Cognizant",
+    "DXC Technology"
+  ],
+  "market_segment_focus": [
+    "Large Enterprises",
+    "Global 2000 Companies",
+    "Public Sector"
+  ],
+  "analyst_report_rankings": [
+    {
+      "report_name": "Gartner Magic Quadrant for IT Services",
+      "ranking": "Leader",
+      "category": "Various, e.g., Data & Analytics, Cloud, Application Services"
+    },
+    {
+      "report_name": "Forrester Wave",
+      "ranking": "Leader",
+      "category": "Various, e.g., Digital Experience Services, AI Services"
+    },
+    {
+      "report_name": "IDC MarketScape",
+      "ranking": "Leader",
+      "category": "Various, e.g., Worldwide Digital Transformation Services"
+    }
+  ],
+  "swot_strengths": [
+    "Strong brand reputation and global presence",
+    "Diversified service portfolio and industry verticals",
+    "Robust financial performance and healthy margins",
+    "Large, skilled, and diverse workforce",
+    "Strong R&D and innovation focus (Pace Ports, COIN\u2122)",
+    "High client satisfaction and retention"
+  ],
+  "swot_weaknesses": [
+    "Dependence on North American and European markets",
+    "Large organizational size can sometimes lead to slower decision-making",
+    "Intense competition in the IT services market",
+    "Talent attrition rates, though managed, remain a challenge"
+  ],
+  "swot_opportunities": [
+    "Accelerated digital transformation across industries",
+    "Growing demand for AI, Generative AI, and cloud services",
+    "Expansion into new geographies and emerging markets",
+    "Strategic acquisitions to enhance capabilities and market share",
+    "Leveraging proprietary platforms for recurring revenue streams",
+    "Increased focus on sustainability and ESG consulting"
+  ],
+  "swot_threats": [
+    "Global economic slowdowns and recessionary pressures",
+    "Geopolitical instability and trade tensions",
+    "Rapid technological changes requiring continuous upskilling",
+    "Cybersecurity threats and data privacy regulations",
+    "Intensifying competition from niche players and hyperscalers",
+    "Currency fluctuations impacting revenue and profitability"
+  ],
+  "market_trends_impacting_company": [
+    "Hyper-personalization of customer experiences",
+    "Rise of Generative AI and its enterprise adoption",
+    "Cloud-native transformation and multi-cloud strategies",
+    "Increased focus on cybersecurity and data privacy",
+    "Sustainability and ESG integration in business operations",
+    "Talent scarcity and the future of work models"
+  ],
+  "regulatory_environment_impact": [
+    "Data privacy regulations (GDPR, CCPA)",
+    "Industry-specific compliance (e.g., financial services, healthcare)",
+    "Taxation policies in various operating geographies",
+    "Labor laws and employment regulations"
+  ],
+  "geopolitical_risks": [
+    "Trade protectionism",
+    "Regional conflicts impacting global supply chains",
+    "Visa restrictions affecting talent mobility",
+    "Cyber warfare and state-sponsored attacks"
+  ],
+  "customer_satisfaction_score": null,
+  "brand_reputation_score": null,
+  "global_presence_countries": 46,
+  "total_employees": 603305,
+  "employee_growth_yoy_percentage": 2.0,
+  "employee_turnover_rate_percentage": 13.3,
+  "average_employee_salary_usd": null,
+  "employee_benefits_summary": [
+    "Comprehensive health and wellness programs (medical, dental, vision)",
+    "Retirement plans (provident fund, gratuity, pension schemes)",
+    "Life and disability insurance",
+    "Paid time off (vacation, sick leave, holidays)",
+    "Learning and development platforms (TCS iON, internal academies)",
+    "Employee assistance programs (counseling, financial advice)",
+    "Flexible work arrangements and remote work options",
+    "Maternity and paternity leave benefits",
+    "Employee recognition programs",
+    "Subsidized transportation and food services (in some locations)"
+  ],
+  "work_life_balance_rating": 3.8,
+  "diversity_inclusion_initiatives": [
+    "Gender diversity programs (e.g., 'Women in Leadership')",
+    "Inclusion for persons with disabilities",
+    "LGBTQ+ inclusive policies and support groups",
+    "Cultural diversity celebrations and awareness programs",
+    "Unconscious bias training"
+  ],
+  "training_development_programs": [
+    "TCS iON learning platform",
+    "Internal academies for specific technologies (e.g., Cloud, AI)",
+    "Leadership development programs",
+    "Certifications and external training sponsorships",
+    "Mentorship and coaching programs"
+  ],
+  "career_progression_opportunities": true,
+  "employee_engagement_score": null,
+  "company_culture_description": "TCS fosters a culture of continuous learning, innovation, and collaboration. It emphasizes a 'purpose-driven' approach, encouraging employees to contribute to societal good. The work environment is professional, meritocratic, and values diversity and inclusion. There's a strong focus on employee well-being and career growth through extensive training and development programs.",
+  "remote_work_policy": "Hybrid work model, with a gradual return to office, balancing flexibility with collaboration.",
+  "employee_recognition_programs": [
+    "Applause Awards",
+    "Star of the Month/Quarter",
+    "Long Service Awards",
+    "Spot Awards"
+  ],
+  "health_wellness_programs": [
+    "Medical insurance coverage",
+    "Wellness challenges and fitness programs",
+    "Mental health support and counseling",
+    "Ergonomic assessments",
+    "Preventive health check-ups"
+  ],
+  "maternity_paternity_leave_policy": "Generous maternity leave (typically 26 weeks in India) and paternity leave, adhering to local regulations.",
+  "employee_resource_groups": [
+    "Women in TCS",
+    "TCS Cares (for employees with disabilities)",
+    "LGBTQ+ Allies Network",
+    "Various cultural and interest-based groups"
+  ],
+  "glassdoor_rating": 3.9,
+  "ceo_approval_rating_glassdoor": 89.0,
+  "recommend_to_friend_rating_glassdoor": 80.0,
+  "employee_satisfaction_drivers": [
+    "Career opportunities and growth",
+    "Work-life balance",
+    "Compensation and benefits",
+    "Company culture and values",
+    "Learning and development"
+  ],
+  "employee_retention_strategies": [
+    "Competitive compensation and benefits",
+    "Robust learning and development programs",
+    "Clear career progression paths",
+    "Focus on employee well-being and work-life balance",
+    "Inclusive and diverse work environment",
+    "Employee recognition and rewards"
+  ],
+  "latest_news_headline_1": "TCS Q3 FY24 Results: Strong Performance Driven by Cloud and AI Deals",
+  "latest_news_url_1": "https://www.tcs.com/newsroom/press-releases/tcs-announces-q3-fy24-results",
+  "latest_news_date_1": "2024-01-11",
+  "latest_news_headline_2": "TCS Expands Strategic Partnership with NVIDIA to Build Generative AI Solutions",
+  "latest_news_url_2": "https://www.tcs.com/newsroom/press-releases/tcs-expands-strategic-partnership-nvidia-build-generative-ai-solutions",
+  "latest_news_date_2": "2023-11-15",
+  "major_recent_acquisitions": [],
+  "major_recent_partnerships": [
+    {
+      "partner_name": "NVIDIA",
+      "date": "2023-11-15",
+      "description": "Expanded partnership to develop and deploy Generative AI solutions for enterprises."
+    },
+    {
+      "partner_name": "Jaguar Land Rover (JLR)",
+      "date": "2023-08-01",
+      "description": "Strategic partnership to transform JLR's IT landscape and accelerate digital transformation."
+    }
+  ],
+  "recent_product_service_launches": [
+    {
+      "name": "TCS Generative AI Enterprise Adoption Framework",
+      "date": "2023-09-01",
+      "description": "A comprehensive framework to help enterprises adopt and scale Generative AI solutions responsibly."
+    },
+    {
+      "name": "TCS AI WisdomNext\u2122",
+      "date": "2023-06-01",
+      "description": "A new platform to help clients harness the power of AI and Generative AI."
+    }
+  ],
+  "recent_awards_recognitions": [
+    {
+      "award_name": "Top Employer in North America, Europe, Asia Pacific",
+      "date": "2024-01-01",
+      "awarding_body": "Top Employers Institute"
+    },
+    {
+      "award_name": "Leader in Gartner Magic Quadrant for Public Cloud IT Transformation Services",
+      "date": "2023-07-01",
+      "awarding_body": "Gartner"
+    },
+    {
+      "award_name": "Global Top Employer for Women",
+      "date": "2023-03-01",
+      "awarding_body": "Bloomberg Gender-Equality Index"
+    }
+  ],
+  "csr_initiatives": [
+    {
+      "name": "TCS goIT",
+      "description": "A global program that introduces underserved students to computer science and career paths in technology."
+    },
+    {
+      "name": "Adult Literacy Program (ALP)",
+      "description": "Leveraging technology to promote functional literacy among adults in rural communities."
+    },
+    {
+      "name": "BridgeIT",
+      "description": "A program focused on digital inclusion and bridging the digital divide."
+    },
+    {
+      "name": "Affirmative Action Program",
+      "description": "Initiatives to promote diversity and inclusion, particularly for marginalized communities."
+    }
+  ],
+  "environmental_sustainability_goals": [
+    "Achieve Net Zero emissions by 2030",
+    "Transition to 100% renewable energy",
+    "Reduce per capita energy and water consumption",
+    "Promote circular economy principles in operations"
+  ],
+  "social_impact_programs": [
+    "Education and skill development for youth",
+    "Health and well-being initiatives",
+    "Environmental conservation and restoration projects",
+    "Disaster relief and community support"
+  ],
+  "governance_structure_overview": "TCS operates under the Tata Group's robust governance framework, adhering to high standards of corporate ethics, transparency, and accountability. It has a diverse Board of Directors with a mix of executive and independent members, and various committees overseeing audit, risk, CSR, and stakeholder relationships.",
+  "sustainability_reports_url": "https://www.tcs.com/investor-relations/annual-reports",
+  "carbon_neutrality_target_year": 2030,
+  "diversity_equity_inclusion_report_url": "https://www.tcs.com/careers/diversity-inclusion",
+  "ethical_sourcing_policy": true,
+  "supply_chain_sustainability_initiatives": [
+    "Supplier code of conduct",
+    "Assessment of supplier ESG performance",
+    "Promoting sustainable procurement practices",
+    "Collaboration with suppliers on emission reduction"
+  ],
+  "un_sdg_alignment": [
+    "SDG 4: Quality Education",
+    "SDG 5: Gender Equality",
+    "SDG 8: Decent Work and Economic Growth",
+    "SDG 9: Industry, Innovation, and Infrastructure",
+    "SDG 12: Responsible Consumption and Production",
+    "SDG 13: Climate Action"
+  ],
+  "esg_rating": "High (e.g., MSCI AAA, Sustainalytics Low Risk)"
+}

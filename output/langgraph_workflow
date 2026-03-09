@@ -1,0 +1,32 @@
+// LangGraph Workflow
+digraph {
+	rankdir=TB size="12,16"
+	node [fillcolor=lightblue shape=box style="rounded,filled"]
+	START [label="START
+(Company Name)" fillcolor=green]
+	GROQ [label="Groq Collector
+(LLM 1)" fillcolor=lightyellow]
+	HF [label="HuggingFace Collector
+(LLM 2)" fillcolor=lightyellow]
+	GEMINI [label="Gemini Collector
+(LLM 3)" fillcolor=lightyellow]
+	JUDGE [label="Judge Consolidation
+(Merge & Pick Best)" fillcolor=lightcoral]
+	SAVE [label="Save Results
+(JSON + Excel)" fillcolor=lightgreen]
+	END [label="END
+(Done)" fillcolor=green]
+	START -> GROQ
+	GROQ -> HF
+	HF -> GEMINI
+	GEMINI -> JUDGE
+	JUDGE -> SAVE
+	SAVE -> END
+	subgraph cluster_collectors {
+		color=blue label="Collectors (Parallel)"
+		node [fillcolor=lightyellow]
+		GROQ
+		HF
+		GEMINI
+	}
+}

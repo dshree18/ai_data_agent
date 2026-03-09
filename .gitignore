@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.env
+output/*.xlsx
+output/test/
+.langgraph_api/
+*.pckl
+output/*_final.json
+output/*_agent*.json
+output/*_report.json
+output/langgraph_workflow

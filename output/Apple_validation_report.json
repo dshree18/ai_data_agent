@@ -1,0 +1,12 @@
+{
+  "total_fields": 163,
+  "filled_fields": 159,
+  "null_fields": 4,
+  "coverage_pct": 97.5,
+  "missing": [
+    "recent_funding_rounds",
+    "total_capital_raised",
+    "exit_strategy_history",
+    "layoff_history"
+  ]
+}
